@@ -42,10 +42,6 @@
           "prompt_optimizer": {
             "type": "boolean"
           },
-          "enable_safety_checker": {
-            "type": "boolean",
-            "description": "Enable the safety checker."
-          },
           "callback_url": {
             "type": "string"
           }
@@ -81,9 +77,6 @@
             "default": "768p"
           },
           "prompt_optimizer": {
-            "type": "boolean"
-          },
-          "enable_safety_checker": {
             "type": "boolean"
           },
           "callback_url": {
@@ -123,9 +116,6 @@
           "prompt_optimizer": {
             "type": "boolean"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -163,9 +153,6 @@
           "prompt_optimizer": {
             "type": "boolean"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -194,9 +181,6 @@
           "prompt_optimizer": {
             "type": "boolean"
           },
-          "enable_safety_checker": {
-            "type": "boolean"
-          },
           "callback_url": {
             "type": "string"
           }
@@ -217,9 +201,6 @@
             "default": 6
           },
           "prompt_optimizer": {
-            "type": "boolean"
-          },
-          "enable_safety_checker": {
             "type": "boolean"
           },
           "callback_url": {
